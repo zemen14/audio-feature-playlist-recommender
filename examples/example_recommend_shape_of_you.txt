@@ -1,0 +1,14 @@
+$ python3 cli.py recommend --track "Shape of You" --artist "Ed Sheeran" --top 5
+Seed: "Shape of You" by Ed Sheeran
+  danceability=0.82  energy=0.65  valence=0.93  tempo=95.98
+Top 5 most similar tracks (cosine similarity, standardized features):
+  1. "Brujeria" by El Gran Combo De Puerto Rico  (similarity 0.964)
+     close on instrumentalness 0.00, acousticness 0.56, tempo 93.03
+  2. "Quizas - Remix" by Tony Dize  (similarity 0.960)
+     close on instrumentalness 0.00, speechiness 0.07, energy 0.68
+  3. "On The Low" by Burna Boy  (similarity 0.958)
+     close on valence 0.94, instrumentalness 0.01, liveness 0.08
+  4. "Me Quedaré Contigo" by El Micha  (similarity 0.955)
+     close on instrumentalness 0.00, loudness -3.29, liveness 0.08
+  5. "Ordinary" by Wayne Brady  (similarity 0.954)
+     close on instrumentalness 0.00, acousticness 0.59, liveness 0.08
