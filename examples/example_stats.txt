@@ -1,0 +1,18 @@
+Cleaned dataset: 26229 tracks, 10692 unique artists
+Feature means (after cleaning):
+  danceability       mean 0.654   min 0.000   max 0.983
+  energy             mean 0.697   min 0.000   max 1.000
+  speechiness        mean 0.109   min 0.000   max 0.918
+  acousticness       mean 0.181   min 0.000   max 0.994
+  instrumentalness   mean 0.095   min 0.000   max 0.994
+  liveness           mean 0.191   min 0.000   max 0.996
+  valence            mean 0.506   min 0.000   max 0.991
+  tempo              mean 121.004   min 0.000   max 239.440
+  loudness           mean -6.838   min -46.448   max 1.275
+Tracks per playlist genre:
+  rap        5165
+  pop        4836
+  edm        4603
+  r&b        4067
+  latin      3819
+  rock       3739
