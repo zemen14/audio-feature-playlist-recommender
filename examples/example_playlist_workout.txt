@@ -1,0 +1,13 @@
+$ python3 cli.py playlist --mood workout --size 10
+Playlist mood: workout -- High energy workout: energy >= 0.75, tempo >= 118 BPM, danceability >= 0.60
+10 tracks from 26229 cleaned tracks:
+  1. "SuperThug" by N.O.R.E.  (energy 0.95, valence 0.38, tempo 192 BPM)
+  2. "Freestyler" by Bomfunk MC's  (energy 0.96, valence 0.92, tempo 164 BPM)
+  3. "Personality" by Mr. WildFire  (energy 0.98, valence 0.51, tempo 150 BPM)
+  4. "2 Of Amerikaz Most Wanted - (Explicit)" by 2Pac  (energy 0.91, valence 0.82, tempo 198 BPM)
+  5. "The Whole World (feat. Killer Mike)" by OutKast  (energy 0.85, valence 0.72, tempo 185 BPM)
+  6. "A.D.I.D.A.S. - Explicit Album Version" by Killer Mike  (energy 0.83, valence 0.69, tempo 186 BPM)
+  7. "La Bicicleta" by Carlos Vives  (energy 0.94, valence 0.95, tempo 180 BPM)
+  8. "HUMBLE. - SKRILLEX REMIX" by Skrillex  (energy 0.93, valence 0.87, tempo 150 BPM)
+  9. "Tengo Niveles" by J Montez  (energy 0.89, valence 0.40, tempo 180 BPM)
+  10. "Make up" by St. Viper  (energy 0.83, valence 0.82, tempo 206 BPM)
