@@ -1,0 +1,13 @@
+$ python3 cli.py playlist --mood calm-focus --size 10
+Playlist mood: calm-focus -- Calm focus: energy <= 0.45, acousticness >= 0.40, speechiness <= 0.10 (few lyrics)
+10 tracks from 26229 cleaned tracks:
+  1. "Reach" by chief.  (energy 0.07, valence 0.26, tempo 73 BPM)
+  2. "Life" by Slumberville  (energy 0.12, valence 0.13, tempo 74 BPM)
+  3. "Revell" by Smoke Trees  (energy 0.09, valence 0.53, tempo 81 BPM)
+  4. "Sunflower Serenade" by Minthaze  (energy 0.12, valence 0.30, tempo 117 BPM)
+  5. "Twilight Solitude" by CASIOPEA  (energy 0.13, valence 0.14, tempo 120 BPM)
+  6. "Wildflower" by Joe Corfield  (energy 0.14, valence 0.66, tempo 91 BPM)
+  7. "Building A Family" by Mark Isham  (energy 0.13, valence 0.54, tempo 124 BPM)
+  8. "sundown" by mt. fujitive  (energy 0.17, valence 0.46, tempo 76 BPM)
+  9. "Grasshopper" by Agnes Obel  (energy 0.08, valence 0.16, tempo 120 BPM)
+  10. "Pyrite" by Sarah, the Illstrumentalist  (energy 0.14, valence 0.78, tempo 82 BPM)
