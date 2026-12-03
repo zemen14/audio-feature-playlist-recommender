@@ -1,0 +1,14 @@
+$ python3 cli.py recommend --track "Blinding Lights" --artist "The Weeknd" --top 5
+Seed: "Blinding Lights" by The Weeknd
+  danceability=0.51  energy=0.80  valence=0.34  tempo=171.02
+Top 5 most similar tracks (cosine similarity, standardized features):
+  1. "Part-Time Lover" by Dabin  (similarity 0.992)
+     close on instrumentalness 0.00, liveness 0.10, speechiness 0.07
+  2. "POP/STARS" by K/DA  (similarity 0.987)
+     close on instrumentalness 0.00, tempo 170.04, acousticness 0.02
+  3. "Criminal" by Framing Hanley  (similarity 0.985)
+     close on acousticness 0.00, instrumentalness 0.00, danceability 0.50
+  4. "On Our Own" by Showtek  (similarity 0.981)
+     close on instrumentalness 0.00, speechiness 0.06, valence 0.36
+  5. "Painkiller" by DREAMERS  (similarity 0.979)
+     close on instrumentalness 0.00, acousticness 0.00, liveness 0.11
